@@ -50,3 +50,5 @@
 ## Output and Formatting
 - The system shall format and display conversion results according to the provided example image.
 - The system shall display message boxes consistent with the provided samples (Exit confirmation and NaN error).
+
+  Checkout the demo on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7414306510262140928/)
